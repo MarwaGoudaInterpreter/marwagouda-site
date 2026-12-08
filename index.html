@@ -12,7 +12,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Marwa Gouda · Conference Interpreter, Translator and Voice-over Artist</title>
-<meta name="description" content="Marwa Gouda, Arabic–English conference interpreter, translator and voice-over artist in Cairo.">
+<meta name="description" content="Marwa Gouda, Arabic–English conference and legal interpreter in Cairo, for conferences, lawyers and private sessions, on site or remote. Also a translator and voice-over artist.">
 <link rel="alternate" hreflang="en" href="https://www.marwagouda.com/">
 <link rel="alternate" hreflang="ar" href="https://www.marwagouda.com/ar/">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Amiri:wght@400;700&family=Lato:wght@300;400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;600&display=swap">
@@ -113,7 +113,7 @@ html[lang=ar] .quote select{background-position:left 2px center;padding-right:0;
 .links a.cta{color:var(--ink);font-weight:700;border-bottom-color:var(--ink)}
 @media (max-width:640px){.quote{grid-template-columns:1fr}}
 /* service picker: three quiet cards; the chosen one gets a dark border */
-.quote .pick{grid-column:1/-1;border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.quote .pick{grid-column:1/-1;border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 .quote .pick legend{font-size:.85rem;color:var(--muted);margin-bottom:8px;padding:0}
 .quote .pick label{position:relative;display:block;border:1px solid #D4D4D4;border-radius:3px;padding:16px 16px 14px;cursor:pointer;color:var(--text);transition:border-color .15s,background-color .15s}
 .quote .pick input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
@@ -168,6 +168,8 @@ html[lang=ar] .quote select{background-position:left 2px center;padding-right:0;
 <h2 class="serif">Interpreting &amp; Translation</h2>
 <h3>Conference interpreting · Arabic ⇄ English</h3>
 <p>Simultaneous and consecutive, on site or remote. Each event gets its own glossary, prepared from the agenda and speakers' papers. Documents stay confidential, and NDAs are welcome.</p>
+<h3>Legal &amp; private sessions · Arabic ⇄ English</h3>
+<p>Consecutive interpreting for attorney–client meetings, witness interviews, depositions, mediation and arbitration, and business negotiations, booked by the hour. In person in Cairo, or remotely by Zoom, Teams or phone, scheduled to suit clients in the United States, the UK and the Gulf. Everything said in the session stays confidential, and NDAs are welcome. <a href="?service=legal#contact">Book a private session</a></p>
 <h3>Translation &amp; voice-over · English, German → Arabic</h3>
 <p>Translation, editing, post-editing and subtitling for agencies and brands, in marketing, automotive, technical, IT and e-learning content. And an Arabic voice in Modern Standard or Egyptian for commercials, narration, e-learning and IVR, with a team of male and female voice talents, copywriters and video editors for bigger projects.</p>
 <h3>Need an interpreter at the Notary Public (Shahr El-Aqari)?</h3>
@@ -230,7 +232,7 @@ html[lang=ar] .quote select{background-position:left 2px center;padding-right:0;
 <h2 class="serif">Request a Quote</h2>
 <p>Choose a service and tell me about your project. I will reply with a tailored quote, usually within a day.</p>
 <form class="quote" id="quote" novalidate>
-<fieldset class="pick"><legend>What do you need?</legend><label><input type="radio" name="svc" value="interp" data-name="Conference interpreting" required><b>Conference interpreting</b><span>Simultaneous or consecutive, Arabic ⇄ English</span></label><label><input type="radio" name="svc" value="trans" data-name="Translation" required><b>Translation</b><span>English or German into Arabic</span></label><label><input type="radio" name="svc" value="vo" data-name="Voice-over" required><b>Voice-over</b><span>Arabic, Modern Standard or Egyptian</span></label></fieldset>
+<fieldset class="pick"><legend>What do you need?</legend><label><input type="radio" name="svc" value="interp" data-name="Conference interpreting" required><b>Conference interpreting</b><span>Simultaneous or consecutive, Arabic ⇄ English</span></label><label><input type="radio" name="svc" value="legal" data-name="Legal or private session" required><b>Legal or private session</b><span>Lawyers, meetings and interviews, by the hour</span></label><label><input type="radio" name="svc" value="trans" data-name="Translation" required><b>Translation</b><span>English or German into Arabic</span></label><label><input type="radio" name="svc" value="vo" data-name="Voice-over" required><b>Voice-over</b><span>Arabic, Modern Standard or Egyptian</span></label></fieldset>
 <p class="hint" id="qhint">Choose a service above to see the questions for it.</p>
 <div class="grp" id="qbody" hidden>
 <label>Your name<input name="name" autocomplete="name" required></label>
@@ -244,6 +246,15 @@ html[lang=ar] .quote select{background-position:left 2px center;padding-right:0;
 <label>Working hours per day<input name="interp-hours" data-k="Working hours per day" placeholder="e.g. 9:00 to 17:00"></label>
 <label>Interpreting booth and equipment<select name="interp-equip" data-k="Interpreting booth and equipment"><option value="">Choose…</option><option>Provided by the venue</option><option>Not available yet</option><option>Not sure</option><option>Remote platform</option></select></label>
 <label class="full">About the event<textarea name="interp-about" data-k="About the event" placeholder="Topic, audience, number of participants, speeches or slides available…"></textarea></label>
+</div>
+<div class="grp" data-svc="legal" hidden>
+<label>Type of session<select name="legal-type" data-k="Type of session"><option value="">Choose…</option><option>Attorney–client meeting</option><option>Witness interview or deposition</option><option>Mediation or arbitration</option><option>Business meeting or negotiation</option><option>Other</option></select></label>
+<label>Languages<select name="legal-dir" data-k="Languages"><option value="">Choose…</option><option>Arabic ⇄ English, both directions</option><option>English into Arabic</option><option>Arabic into English</option></select></label>
+<label>In person or remote<select name="legal-mode" data-k="In person or remote"><option value="">Choose…</option><option>Remote by video (Zoom, Teams…)</option><option>By phone</option><option>In person in Cairo</option></select></label>
+<label>Expected length<select name="legal-length" data-k="Expected length"><option value="">Choose…</option><option>About 1 hour</option><option>2 to 3 hours</option><option>Half a day</option><option>A full day or more</option><option>Not sure yet</option></select></label>
+<label class="full">Preferred date and time, with your time zone<input name="legal-when" data-k="Preferred date and time" required placeholder="e.g. 15 December, 10:00 New York time"></label>
+<label class="full">About the session<textarea name="legal-about" data-k="About the session" placeholder="Who will take part, the subject matter in general terms, and any documents I could read beforehand. No confidential details are needed at this stage."></textarea></label>
+<p class="hint">If you have documents I should read beforehand, please attach them to the email.</p>
 </div>
 <div class="grp" data-svc="trans" hidden>
 <label>Language pair<select name="trans-pair" data-k="Language pair"><option value="">Choose…</option><option>English into Arabic</option><option>German into Arabic</option></select></label>
@@ -285,6 +296,11 @@ f.querySelectorAll('.grp[data-svc="'+c.value+'"] [data-k]').forEach(function(el)
 var msg=lines.join('\n'),subj=T.subj.replace('{svc}',svc);
 if(!b||b.value!=='wa')location.href='mailto:info@marwagouda.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(msg);
 else window.open('https://wa.me/201000971283?text='+encodeURIComponent(msg),'_blank','noopener');});})();
+
+(function(){var s=new URLSearchParams(location.search).get('service');if(!s)return;
+var r=document.querySelector('#quote input[name=svc][value="'+s.replace(/[^a-z]/g,'')+'"]');if(!r)return;
+r.checked=true;r.dispatchEvent(new Event('change',{bubbles:true}));
+var c=document.getElementById('contact');if(c)setTimeout(function(){c.scrollIntoView()},50);})();
 </script>
 <hr>
 <h2 class="serif" style="margin-top:40px">Contact</h2>
